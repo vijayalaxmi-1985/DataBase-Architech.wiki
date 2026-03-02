@@ -34,14 +34,18 @@ Note:
 •	Redo entries are generated when Database is in NOARCHIVELOG Mode, but these redo entries are never archived.
 
 Does TRUNCATE generate redo?
+
 Yes TRUNCATE generated redo entries for metadata changes. But it does NOT generate redo for each row deletion (Like DELETE Statement).
 How Redo Works
+
+
 •	Whenever we create a database these redo logs are in groups.
 •	When Database is created using DBCA, By default there are three Redo Log Groups Group 1, Group 2, Group 3 and each Redo Log Group have 1 Redo log member in each.
 •	Each group can have one or more group members.
 •	Each Group has Size. Member Size = Group Size, Members itself doesn't have a size.
 On Every 3 seconds LGWR writes redo log entries from Redo Log Buffer (memory) to Online Redo Log Files (disk).
 Note:
+
 •	If one redo log member fails Oracle uses the other.
 •	When database starts, It starts writing into Group 1 members. At this point Group 1 status = Current.
 •	Suppose Group 1 members is full then automatically Log Switch occurs and it will start writing into Group 2 members. Now At this point Group 2 status = Current and Group 1 status = Active.
@@ -76,11 +80,13 @@ We have two Main views for Redo Log. 1. V$LOG
 •	V$LOG Shows information about Redo Log Groups.
 •	It shows redo log status
 
+
 SELECT 
   group#, members, sequence#, status, bytes/1024/1024 AS MB, archived
 FROM v$log
 ORDER BY group#;
 Here
+
 •	Bytes = Size of Redo log file.
 •	Members = Total members inside group.
 •	Status has three value
@@ -91,6 +97,7 @@ iii.	INACTIVE - Redo log file are available again for new redo entries.
 2. V$LOGFILE
 •	Shows information about Redo Log Members (physical files).
 •	Using V$LOGFILE you can get redo log file location.
+
 SELECT 
  group#, member, status, type
 FROM v$logfile
@@ -107,6 +114,7 @@ ON e.group# =lf.group#
 ORDER BY e.group#;
 Check if any group has only one member
 This helps detect missing multiplexing.
+
 SELECT 
   group#, COUNT(*) AS members
 FROM v$logfile
@@ -127,6 +135,7 @@ SELECT
 FROM v$log_history 
 ORDER BY first_time DESC;
 What is multiplexing
+
 Adding another physical redo log file inside an existing redo log group is called multiplexing
 How to Add a Redo Log Member to an Existing Group
 ALTER DATABASE ADD LOGFILE 
@@ -138,6 +147,7 @@ SELECT group#, member
 FROM v$logfile
 ORDER BY group#;
 
+
 Note
 •	You can add new log member only when Database is in MOUNT or OPEN State.
 •	Size of new log member = same as Log group size.
@@ -147,6 +157,7 @@ Q. Can you add members when group is in CURRENT State.
 How to Add a Redo Log Group
 adding a redo group means Creating a new logical redo log group with one or more physical member
 •	New groups always start as INACTIVE.
+
 
 ALTER DATABASE ADD LOGFILE 
 GROUP 4 '/u01/app/oracle/oradata/PROD/redo04a.log' 
@@ -168,17 +179,21 @@ Q. Can We Drop a Redo Log Group?
 •	Yes you can Drop a Redo Log Group but only if the group is INACTIVE and the database still has at least two redo log groups remaining.
 
 Note:
+
 •	CURRENT and ACTIVE groups cannot be dropped.
 ALTER DATABASE DROP LOGFILE GROUP 3;
 How to drop Group having Status CURRENT or ACTIVE
 If GROUP Status = CURRENT , perform manual switch else start from manual checkpoint.
 Note:
+
 •	Minimum 2 redo log groups must remain inside database
 # Step 1: If Group is in CURRENT state the perform manual Log Switch to change Status from CURRENT to ACTIVE
 
 ALTER SYSTEM SWITCH LOGFILE
 
+
 # Step 2: Once Group is in ACTIVE status, it need to be archived. Perform manual checkpoint which ensure all Dirty buffers written to datafiles. Now status will become INACTIVE
+
 
 # Step 3: Verify Status of Group, INACTIVE state shows Group is safe to DROP
 SELECT group#, status FROM v$log;
