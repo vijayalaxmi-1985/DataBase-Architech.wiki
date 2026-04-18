@@ -1,4 +1,5 @@
 🔸 **Difference Between Physical Backup and Logical Backup**
+
 **Meaning**
 Physical Backup: Copy of actual database files.
 Logical Backup: Copy of data in the form of SQL statements.
