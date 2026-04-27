@@ -9,3 +9,7 @@ Then we have to create one logical directory.
 
 Created one directory path ‘impbackup’
 <img width="701" height="28" alt="image" src="https://github.com/user-attachments/assets/c2c94086-7cd9-4d2f-a894-ae401097cdec" />
+We will copy hr user backup from export and pasted inside this ’impbackup’, its reflecting inside ‘impbackup’ directory.
+<img width="947" height="355" alt="image" src="https://github.com/user-attachments/assets/3b6df816-9b38-4129-ac14-c73bb136dd99" />
+
+
