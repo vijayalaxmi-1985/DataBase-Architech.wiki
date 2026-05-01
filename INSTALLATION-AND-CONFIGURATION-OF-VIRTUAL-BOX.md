@@ -14,7 +14,7 @@ box interface.
 
 and click Next, as shown below:
 <img width="1570" height="841" alt="image" src="https://github.com/user-attachments/assets/c53e82b4-b4d5-41e0-8e06-cf09b9b52036" />
-<img width="1570" height="841" alt="image" src="https://github.com/user-attachments/assets/c53e82b4-b4d5-41e0-8e06-cf09b9b52036" />
+
 
 
 
