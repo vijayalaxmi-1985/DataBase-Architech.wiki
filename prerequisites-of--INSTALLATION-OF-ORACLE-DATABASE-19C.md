@@ -8,5 +8,9 @@ cd is the commond to change into a directory
 
 unzip files into directory
 <img width="943" height="741" alt="image" src="https://github.com/user-attachments/assets/0c42f6b1-c0ca-4025-ae92-9c16da0de41c" />
+<img width="558" height="65" alt="image" src="https://github.com/user-attachments/assets/6bcc4eba-4be3-4f0a-a2ee-209c8b0ef9d1" />
+Right now,you are logged in as root.if you unzip as root,the oracle user wont have permission to run the installer later.you need to give ownership of directory to the oracle user:
+<img width="558" height="65" alt="image" src="https://github.com/user-attachments/assets/5bb4c000-f5cc-419c-8451-037d8c9d800e" />
+
 
 
