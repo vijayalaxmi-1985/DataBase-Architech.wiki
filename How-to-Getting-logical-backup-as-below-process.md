@@ -1,5 +1,5 @@
 **To create Physical direcory in $ prompt**
-<img width="420" height="53" alt="image" src="https://github.com/user-attachments/assets/7bc224e1-5954-471a-a3fc-2473bffdea77" />
+
 
 
 we have to create logical directory path.
