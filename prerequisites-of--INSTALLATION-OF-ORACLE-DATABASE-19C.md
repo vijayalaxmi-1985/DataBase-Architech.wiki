@@ -11,6 +11,8 @@ unzip files into directory
 <img width="558" height="65" alt="image" src="https://github.com/user-attachments/assets/6bcc4eba-4be3-4f0a-a2ee-209c8b0ef9d1" />
 Right now,you are logged in as root.if you unzip as root,the oracle user wont have permission to run the installer later.you need to give ownership of directory to the oracle user:
 <img width="558" height="65" alt="image" src="https://github.com/user-attachments/assets/5bb4c000-f5cc-419c-8451-037d8c9d800e" />
+<img width="447" height="46" alt="image" src="https://github.com/user-attachments/assets/49cd1502-f85a-48f3-a50f-038ed301fa25" />
+
 
 
 
