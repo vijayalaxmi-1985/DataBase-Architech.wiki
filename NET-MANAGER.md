@@ -20,4 +20,13 @@ Oracle Net Manager is the central tool for setting up how Oracle clients and ser
 **Execute the netmgr tool**
 <img width="1397" height="780" alt="image" src="https://github.com/user-attachments/assets/193e9711-4d66-49e8-991c-0489ba3f56cb" />
 
+Select Listener, then Add Address:-
+
+**Choose the Name of the Lsitener**
+
+Select Database Service and Add Database -
+<img width="1406" height="777" alt="image" src="https://github.com/user-attachments/assets/0b256f92-e5d8-4033-b016-d4c45cdccfbb" />
+
+
+
 
