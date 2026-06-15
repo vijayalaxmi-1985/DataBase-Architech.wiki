@@ -16,3 +16,8 @@ The Oracle Net Manager interface includes a toolbar and menu options, as well as
 
 Oracle Net Manager is the central tool for setting up how Oracle clients and servers find and talk to each other across a network.
 
+
+**Execute the netmgr tool**
+<img width="1397" height="780" alt="image" src="https://github.com/user-attachments/assets/193e9711-4d66-49e8-991c-0489ba3f56cb" />
+
+
