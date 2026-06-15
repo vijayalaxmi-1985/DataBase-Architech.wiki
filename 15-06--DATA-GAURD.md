@@ -1,4 +1,4 @@
-# What is Oracle Data Guard?
+### # What is Oracle Data Guard?
 
 Oracle Data Guard ensures high availability, data protection, and disaster recovery for enterprise data. It provides a comprehensive set of services that create, maintain, manage, and monitor one or more standby databases to enable production Oracle databases to survive disasters and data corruptions.
 
@@ -14,10 +14,10 @@ Data Guard is included in Oracle Enterprise Edition. Oracle Active Data Guard is
 
 a) Primary Database
 
-The primary database is the main database that serves the production workload. It continuously generates and archives redo logs, capturing changes to the data. [Oracle DBA Training](https://learnomate.org/a-brief-overview-about-oracle-dataguard-architecture/)
+The primary database is the main database that serves the production workload. It continuously generates and archives redo logs, capturing changes to the data. 
 b) Standby Database
 
-A standby database is a transactionally consistent copy of the primary database. Using a backup copy of the primary database, you can have up to nine standby databases incorporated in a Data Guard configuration. Once created, Data Guard automatically maintains each standby database. [GoLogica](https://www.gologica.com/elearning/what-is-oracle-data-guard-learn-here/)
+A standby database is a transactionally consistent copy of the primary database. Using a backup copy of the primary database, you can have up to nine standby databases incorporated in a Data Guard configuration. Once created, Data Guard automatically maintains each standby database. 
 c) Data Guard Broker
 
 Oracle Data Guard Broker provides a framework for managing and automating Data Guard configurations. It simplifies tasks such as switchover, failover, and configuration changes.
@@ -26,7 +26,7 @@ Oracle Data Guard Broker provides a framework for managing and automating Data G
 
 a) Physical Standby
 
-A physical standby database uses Redo Apply (an extension of Oracle media recovery) to maintain an exact, physical replica of the production database. When configured using MAA best practices, Redo Apply uses multiple Oracle-aware validation checks to prevent corruptions that can impact a primary database from impacting the standby. [Oracle](https://docs.oracle.com/en/database/oracle/oracle-database/26/haovw/oracle-data-guard.html)
+A physical standby database uses Redo Apply (an extension of Oracle media recovery) to maintain an exact, physical replica of the production database. When configured using MAA best practices, Redo Apply uses multiple Oracle-aware validation checks to prevent corruptions that can impact a primary database from impacting the standby. 
 
 b) Logical Standby
 
