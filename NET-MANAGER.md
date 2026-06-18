@@ -29,7 +29,7 @@ After that have to click on local, inside that listners are there, we have put t
 **Choose the Name of the Lsitener**
 Here I have put listner name “LISTEN” there I have to put the host as ip address and default port 1521
 
-<img width="1182" height="742" alt="image" src="https://github.com/user-attachments/assets/4b3b3d8e-9e93-47be-88da-0d766580b8de" />
+
 
 
 After start the database, we have to go linux command put : netmgr
