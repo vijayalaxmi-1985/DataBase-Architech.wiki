@@ -21,13 +21,18 @@ Oracle Net Manager is the central tool for setting up how Oracle clients and ser
 <img width="1397" height="780" alt="image" src="https://github.com/user-attachments/assets/193e9711-4d66-49e8-991c-0489ba3f56cb" />
 
 Select Listener, then Add Address:-
+After start the database, we have to go linux command put : netmgr
+Then right hand side that dialogue box will open
+
+After that have to click on local, inside that listners are there, we have put the listners name
 
 **Choose the Name of the Lsitener**
+Here I have put listner name “LISTEN” there I have to put the host as ip address and default port 1521
 
 <img width="1182" height="742" alt="image" src="https://github.com/user-attachments/assets/4b3b3d8e-9e93-47be-88da-0d766580b8de" />
 
 
-Select Service Naming and Add service Naming 
+After start the database, we have to go linux command put : netmgr
 
 
 
