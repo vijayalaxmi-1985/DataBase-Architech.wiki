@@ -24,8 +24,8 @@ Select Listener, then Add Address:-
 
 **Choose the Name of the Lsitener**
 
-Select Database Service and Add Database -
-<img width="1406" height="777" alt="image" src="https://github.com/user-attachments/assets/0b256f92-e5d8-4033-b016-d4c45cdccfbb" />
+<img width="1182" height="742" alt="image" src="https://github.com/user-attachments/assets/4b3b3d8e-9e93-47be-88da-0d766580b8de" />
+
 
 Select Service Naming and Add service Naming 
 
