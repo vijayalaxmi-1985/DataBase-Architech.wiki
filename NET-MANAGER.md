@@ -33,6 +33,9 @@ Here I have put listner name “LISTEN” there I have to put the host as ip add
 After start the database, we have to go linux command put : netmgr
 <img width="1152" height="707" alt="image" src="https://github.com/user-attachments/assets/e1d4aca0-957e-4a20-a025-df87b0e03623" />
 <img width="1120" height="671" alt="image" src="https://github.com/user-attachments/assets/7d2bdc31-e044-47de-a47b-05e928f8ecea" />
+Here I have create two listner “LISTEN” and “LISTNER2” for that ip address can be same but port must be different.
+<img width="1116" height="690" alt="image" src="https://github.com/user-attachments/assets/93d77924-15b2-4da2-a225-086bbefc6ef4" />
+
 
 
 
