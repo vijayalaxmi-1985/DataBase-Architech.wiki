@@ -42,6 +42,9 @@ Select next and select TCP / IP protocol -
 <img width="1137" height="652" alt="image" src="https://github.com/user-attachments/assets/f175ed06-0e2a-43ed-8c9f-5bfbf0f93562" />
 Select Host Name and Given IP Address -
 <img width="1146" height="672" alt="image" src="https://github.com/user-attachments/assets/114008ae-74f4-4f63-be03-e15ddad8da18" />
+Select serive name and Connection Type -
+<img width="1182" height="732" alt="image" src="https://github.com/user-attachments/assets/3794180e-8fa1-49be-bb00-e8325bbecda4" />
+
 
 
 
