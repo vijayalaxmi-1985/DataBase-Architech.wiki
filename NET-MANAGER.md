@@ -44,6 +44,11 @@ Select Host Name and Given IP Address -
 <img width="1146" height="672" alt="image" src="https://github.com/user-attachments/assets/114008ae-74f4-4f63-be03-e15ddad8da18" />
 Select serive name and Connection Type -
 <img width="1182" height="732" alt="image" src="https://github.com/user-attachments/assets/3794180e-8fa1-49be-bb00-e8325bbecda4" />
+Select Next Button and finish -
+<img width="1157" height="655" alt="image" src="https://github.com/user-attachments/assets/49eca3d9-22b1-42ec-ace9-d147d9c4fbe8" />
+Select Save network Configuration and Exit Netmgr -
+<img width="1132" height="707" alt="image" src="https://github.com/user-attachments/assets/497fca3d-e8e9-41c6-9600-60dc874b4c14" />
+
 
 
 
