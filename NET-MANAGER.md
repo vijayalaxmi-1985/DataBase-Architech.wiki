@@ -40,6 +40,9 @@ Select Service Naming and Add service Naming -
 <img width="1117" height="651" alt="image" src="https://github.com/user-attachments/assets/26d38f5b-86f5-467f-9a51-36ac6168ec02" />
 Select next and select TCP / IP protocol -
 <img width="1137" height="652" alt="image" src="https://github.com/user-attachments/assets/f175ed06-0e2a-43ed-8c9f-5bfbf0f93562" />
+Select Host Name and Given IP Address -
+<img width="1146" height="672" alt="image" src="https://github.com/user-attachments/assets/114008ae-74f4-4f63-be03-e15ddad8da18" />
+
 
 
 
