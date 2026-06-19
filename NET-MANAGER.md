@@ -35,6 +35,8 @@ After start the database, we have to go linux command put : netmgr
 <img width="1120" height="671" alt="image" src="https://github.com/user-attachments/assets/7d2bdc31-e044-47de-a47b-05e928f8ecea" />
 Here I have create two listner “LISTEN” and “LISTNER2” for that ip address can be same but port must be different.
 <img width="1116" height="690" alt="image" src="https://github.com/user-attachments/assets/93d77924-15b2-4da2-a225-086bbefc6ef4" />
+Select Service Naming and Add service Naming -
+
 <img width="1117" height="651" alt="image" src="https://github.com/user-attachments/assets/26d38f5b-86f5-467f-9a51-36ac6168ec02" />
 
 
