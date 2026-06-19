@@ -50,6 +50,9 @@ Select Save network Configuration and Exit Netmgr -
 <img width="1132" height="707" alt="image" src="https://github.com/user-attachments/assets/497fca3d-e8e9-41c6-9600-60dc874b4c14" />
 After Saving the configuration, start the listener:-
 <img width="977" height="656" alt="image" src="https://github.com/user-attachments/assets/3a2d53e0-1a51-42d0-8878-3af29c077515" />
+Check listener status -
+<img width="897" height="497" alt="image" src="https://github.com/user-attachments/assets/13e87741-9bbf-450a-aa5e-a6d0dbbfa54b" />
+
 
 
 
