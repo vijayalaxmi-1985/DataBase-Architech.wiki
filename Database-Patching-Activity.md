@@ -36,3 +36,8 @@ Typical Oracle Database Patching Steps
 8. Update Registry Run datapatch -verbose.
 
 9. Validate with opatch DBA_REGISTRY_SQLPATCH.
+
+**Find Alert log File into Database**
+
+<img width="582" height="287" alt="image" src="https://github.com/user-attachments/assets/a4f0d282-79df-4b44-9cd8-ece87fd81fc6" />
+
