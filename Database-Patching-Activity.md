@@ -39,5 +39,6 @@ Typical Oracle Database Patching Steps
 
 **Find Alert log File into Database**
 
-<img width="582" height="287" alt="image" src="https://github.com/user-attachments/assets/a4f0d282-79df-4b44-9cd8-ece87fd81fc6" />
+<img width="876" height="330" alt="image" src="https://github.com/user-attachments/assets/cd019650-2bfd-4b60-9716-a8b59e358661" />
+
 
