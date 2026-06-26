@@ -80,6 +80,16 @@ Check Database Version -
 Verify OPatch version:-
 <img width="677" height="800" alt="image" src="https://github.com/user-attachments/assets/fdae0fd4-43ce-446b-b1ae-cd56334018d2" />
 
+ Check lsinventory -
+lsinventory is an OPatch command used to display the Oracle Home inventory, including installed products and applied patches.
+
+<img width="1410" height="525" alt="image" src="https://github.com/user-attachments/assets/df84c9a2-eb9d-4984-af15-aafd8365b541" />
+<img width="781" height="786" alt="image" src="https://github.com/user-attachments/assets/72c8f22d-6649-48b3-8d6b-7a6602f5dfb5" />
+<img width="772" height="792" alt="image" src="https://github.com/user-attachments/assets/f5b4970b-c916-4dd2-9637-4d4fece96cfd" />
+<img width="882" height="847" alt="image" src="https://github.com/user-attachments/assets/c69a7dac-0b5d-4390-9a54-cc056f64d807" />
+
+
+
 
 
 
