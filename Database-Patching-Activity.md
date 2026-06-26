@@ -71,6 +71,13 @@ Oracle-supplied script used to recompile invalid PL/SQL objects (packages, proce
 <img width="902" height="665" alt="image" src="https://github.com/user-attachments/assets/5596566a-3183-4dba-b9c0-d1184800138e" />
 <img width="857" height="812" alt="image" src="https://github.com/user-attachments/assets/f7ccea04-ae64-4b58-984d-c0a45c589d2b" />
 <img width="696" height="402" alt="image" src="https://github.com/user-attachments/assets/61555509-0e1f-47be-a50a-8adfd1d121fc" />
+This ensures both the SQL patch changes and object recompilation are completed successfully.
+
+Check Database Version -
+
+<img width="822" height="202" alt="image" src="https://github.com/user-attachments/assets/e8a2c97f-1e21-4389-8615-612c78795f8d" />
+
+
 
 
 
