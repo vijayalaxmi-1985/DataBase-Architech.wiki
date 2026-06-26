@@ -77,6 +77,10 @@ Check Database Version -
 
 <img width="822" height="202" alt="image" src="https://github.com/user-attachments/assets/e8a2c97f-1e21-4389-8615-612c78795f8d" />
 
+Verify OPatch version:-
+<img width="677" height="800" alt="image" src="https://github.com/user-attachments/assets/fdae0fd4-43ce-446b-b1ae-cd56334018d2" />
+
+
 
 
 
