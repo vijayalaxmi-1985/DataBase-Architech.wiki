@@ -55,6 +55,12 @@ Typical Oracle Database Patching Steps
 To check Backup completed or Not -
 <img width="1102" height="642" alt="image" src="https://github.com/user-attachments/assets/7ff83089-5633-4a2c-aa4e-0851baac9f6b" />
 
+* Check Invalid Count -
+
+<img width="540" height="172" alt="image" src="https://github.com/user-attachments/assets/0a3b3d41-8e9c-4e19-afe5-244f070c7398" />
+
+
+
 
 
 
