@@ -63,6 +63,16 @@ Check Invalid Objects -
 <img width="462" height="250" alt="image" src="https://github.com/user-attachments/assets/165ea24c-ee1f-4701-988e-46fafc71b6b2" />
 
 
+Recompile invalid PL/SQL objects -
+
+Oracle-supplied script used to recompile invalid PL/SQL objects (packages, procedures, functions, views, triggers, etc.) in the database.
+
+@?/rdbms/admin/utlrp.sql
+<img width="902" height="665" alt="image" src="https://github.com/user-attachments/assets/5596566a-3183-4dba-b9c0-d1184800138e" />
+<img width="857" height="812" alt="image" src="https://github.com/user-attachments/assets/f7ccea04-ae64-4b58-984d-c0a45c589d2b" />
+
+
+
 
 
 
