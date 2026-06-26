@@ -93,6 +93,13 @@ opatch lspatches displays a concise list of all patches applied to the Oracle Ho
 
 <img width="630" height="152" alt="image" src="https://github.com/user-attachments/assets/dd16ca5d-de06-474e-bbf9-009c321228c7" />
 
+To check SQL Patches -
+
+<img width="1492" height="422" alt="image" src="https://github.com/user-attachments/assets/75e1be00-5640-4a12-b3ca-8f7f91be851a" />
+To check FRA Utilization -
+
+<img width="1577" height="362" alt="image" src="https://github.com/user-attachments/assets/771e7bfa-a2d4-417a-8c00-62b93d1d3d6a" />
+
 
 
 
