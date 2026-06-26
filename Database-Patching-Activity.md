@@ -59,6 +59,10 @@ To check Backup completed or Not -
 
 <img width="540" height="172" alt="image" src="https://github.com/user-attachments/assets/0a3b3d41-8e9c-4e19-afe5-244f070c7398" />
 
+Check Invalid Objects -
+<img width="462" height="250" alt="image" src="https://github.com/user-attachments/assets/165ea24c-ee1f-4701-988e-46fafc71b6b2" />
+
+
 
 
 
