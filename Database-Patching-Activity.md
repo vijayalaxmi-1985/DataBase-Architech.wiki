@@ -52,6 +52,11 @@ Typical Oracle Database Patching Steps
 <img width="1561" height="721" alt="image" src="https://github.com/user-attachments/assets/d0b7f2a3-ac23-4873-9e89-2aa2705efaac" />
 
 
+To check Backup completed or Not -
+<img width="1102" height="642" alt="image" src="https://github.com/user-attachments/assets/7ff83089-5633-4a2c-aa4e-0851baac9f6b" />
+
+
+
 
 
 
