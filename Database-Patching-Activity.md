@@ -88,6 +88,12 @@ lsinventory is an OPatch command used to display the Oracle Home inventory, incl
 <img width="772" height="792" alt="image" src="https://github.com/user-attachments/assets/f5b4970b-c916-4dd2-9637-4d4fece96cfd" />
 <img width="882" height="847" alt="image" src="https://github.com/user-attachments/assets/c69a7dac-0b5d-4390-9a54-cc056f64d807" />
 
+ To check List Of Patches -
+opatch lspatches displays a concise list of all patches applied to the Oracle Home.
+
+<img width="630" height="152" alt="image" src="https://github.com/user-attachments/assets/dd16ca5d-de06-474e-bbf9-009c321228c7" />
+
+
 
 
 
