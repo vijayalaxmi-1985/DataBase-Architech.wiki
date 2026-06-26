@@ -49,7 +49,8 @@ Typical Oracle Database Patching Steps
 
 
 <img width="726" height="750" alt="image" src="https://github.com/user-attachments/assets/32778c10-db9c-4b54-b179-f3dcbd3aee6a" />
-<img width="726" height="750" alt="image" src="https://github.com/user-attachments/assets/32778c10-db9c-4b54-b179-f3dcbd3aee6a" />
+<img width="1561" height="721" alt="image" src="https://github.com/user-attachments/assets/d0b7f2a3-ac23-4873-9e89-2aa2705efaac" />
+
 
 
 
