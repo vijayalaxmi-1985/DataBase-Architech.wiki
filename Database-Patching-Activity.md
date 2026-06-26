@@ -101,7 +101,10 @@ To check FRA Utilization -
 <img width="1577" height="362" alt="image" src="https://github.com/user-attachments/assets/771e7bfa-a2d4-417a-8c00-62b93d1d3d6a" />
 
 
+Download Patches And Place into the Server -
+Download the required RU (Release Update) or one-off patch from [Oracle Support (My Oracle Support)](https://support.oracle.com/?utm_source=chatgpt.com).
 
+Unzip Opatch and Patch Utility in server -
 
 
 
