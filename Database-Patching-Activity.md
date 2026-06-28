@@ -105,6 +105,9 @@ Download Patches And Place into the Server -
 Download the required RU (Release Update) or one-off patch from [Oracle Support (My Oracle Support)](https://support.oracle.com/?utm_source=chatgpt.com).
 
 Unzip Opatch and Patch Utility in server -
+<img width="830" height="50" alt="image" src="https://github.com/user-attachments/assets/1a05bd99-5b7f-4b66-be33-9caa7b3290ae" />
+<img width="860" height="43" alt="image" src="https://github.com/user-attachments/assets/d8696dda-c47b-4b1d-a475-6b688b82dbfc" />
+
 
 
 
