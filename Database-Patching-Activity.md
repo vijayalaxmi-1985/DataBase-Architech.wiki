@@ -108,6 +108,9 @@ Unzip Opatch and Patch Utility in server -
 <img width="830" height="50" alt="image" src="https://github.com/user-attachments/assets/1a05bd99-5b7f-4b66-be33-9caa7b3290ae" />
 <img width="860" height="43" alt="image" src="https://github.com/user-attachments/assets/d8696dda-c47b-4b1d-a475-6b688b82dbfc" />
 
+<img width="712" height="152" alt="image" src="https://github.com/user-attachments/assets/6a5a86bf-68b8-4996-82cc-abf4f933df6a" />
+
+
 
 
 
