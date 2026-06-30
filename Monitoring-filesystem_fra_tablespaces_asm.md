@@ -26,6 +26,12 @@ Right now will go inside the oracle directories and check which one how much spa
 <img width="740" height="802" alt="image" src="https://github.com/user-attachments/assets/767e8904-8697-4fac-87c5-60ccf755ef47" />
 <img width="687" height="607" alt="image" src="https://github.com/user-attachments/assets/480d274c-50fc-4bfa-a7ef-70038e8a6bca" />
 
+Here inside the oracle directories i reached up to oracle home we can't delete anywhere no un necessary files found, also we can't delete anything from oracle home else database will crash.
+
+
+
+
+
 
 
 
