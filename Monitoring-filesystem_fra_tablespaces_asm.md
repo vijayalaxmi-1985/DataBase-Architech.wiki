@@ -22,4 +22,10 @@ Only we can delete unnecessary file like trc and trm files.
 
 Right now will go inside the oracle directories and check which one how much space occupied.
 
+<img width="841" height="747" alt="image" src="https://github.com/user-attachments/assets/8bbd5ff3-9c9b-42bd-ba89-b97477be4868" />
+<img width="740" height="802" alt="image" src="https://github.com/user-attachments/assets/767e8904-8697-4fac-87c5-60ccf755ef47" />
+<img width="687" height="607" alt="image" src="https://github.com/user-attachments/assets/480d274c-50fc-4bfa-a7ef-70038e8a6bca" />
+
+
+
 
