@@ -39,4 +39,18 @@ We have to go “OPatch” location there have to check ./opatch lspatches
 
 Here also its reflecting ‘There are no interim patches installed this oracle home’
 <img width="1317" height="162" alt="image" src="https://github.com/user-attachments/assets/499cf52d-32b8-4da8-9d74-29e8c4f12217" />
+Here currently 12c DB is running from /u01 location and 19c binary is there in /u02 location installed there no DB in 19c. By using cat /etc/oratab we get see my current DB ‘kingsuk’ home location.
+
+Its: /u01/app/oracle/product/12.2.0/dbhome_2
+
+<img width="1027" height="692" alt="image" src="https://github.com/user-attachments/assets/61299deb-22ba-4679-9f38-c30b106446e4" />
+
+Now we will check which patch is applied in 19C like 19.3.0 or 19.15.0 or anything else.
+
+Only binaries are installed for 19C no DB are there, so we will go to 19C /home/OPatch location there we can check patch details.
+<img width="1017" height="287" alt="image" src="https://github.com/user-attachments/assets/50fd5ae0-8aca-463a-9a4b-6dc409a77f17" />
+
+Checked by both ‘lspatches’ and ‘lsinventory’ its coming with error code 255. As a reason behind environment was not set for this 19c home location, for check any patch details environment set is must required.
+
+Current home location will check by “echo $ORACLE_HOME” its in /u01
 
