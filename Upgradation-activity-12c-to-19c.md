@@ -53,4 +53,6 @@ Only binaries are installed for 19C no DB are there, so we will go to 19C /home/
 Checked by both ‘lspatches’ and ‘lsinventory’ its coming with error code 255. As a reason behind environment was not set for this 19c home location, for check any patch details environment set is must required.
 
 Current home location will check by “echo $ORACLE_HOME” its in /u01
+<img width="582" height="92" alt="image" src="https://github.com/user-attachments/assets/9badb15f-03a0-4781-8744-a49cd08be3af" />
+
 
