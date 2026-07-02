@@ -54,5 +54,18 @@ Checked by both ‘lspatches’ and ‘lsinventory’ its coming with error code
 
 Current home location will check by “echo $ORACLE_HOME” its in /u01
 <img width="582" height="92" alt="image" src="https://github.com/user-attachments/assets/9badb15f-03a0-4781-8744-a49cd08be3af" />
+Now we will export the home location as 19c home location
+
+export ORACLE_HOME= /u02/app/oracle/product/19.0.0/dbhome_1
+
+Again will check home location by “echo $ORACLE_HOME” its changed to /u02
+
+<img width="1805" height="707" alt="image" src="https://github.com/user-attachments/assets/cd9eda51-3072-4215-8264-2503a33ceee3" />
+
+<img width="1082" height="732" alt="image" src="https://github.com/user-attachments/assets/b30bba9f-2f9f-4626-8e08-8257dc181d5f" />
+<img width="1070" height="802" alt="image" src="https://github.com/user-attachments/assets/2c0ddcc6-1d73-42ab-8af9-4be8df821341" />
+<img width="1002" height="802" alt="image" src="https://github.com/user-attachments/assets/57040d72-3e03-4366-a6c2-838d6cb6a5a6" />
+
+<img width="1092" height="671" alt="image" src="https://github.com/user-attachments/assets/6d61c4bb-ffd6-49eb-aa64-6ab4430ed5c6" />
 
 
