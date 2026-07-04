@@ -68,4 +68,15 @@ Again will check home location by “echo $ORACLE_HOME” its changed to /u02
 
 <img width="1092" height="671" alt="image" src="https://github.com/user-attachments/assets/6d61c4bb-ffd6-49eb-aa64-6ab4430ed5c6" />
 
+Now we have to check invalid objects is there or not, no invalid objects are there right now, if any found we have run’utlrp.sql’ for make all valid.
+
+SELECT owner, object_type, COUNT(*) FROM dba_objects WHERE status='INVALID' GROUP BY owner, object_type ORDER BY owner, object_type;
+
+if any invalid found
+
+@$ORACLE_HOME/rdbms/admin/utlrp.sql
+
+5. Check Invalid Objects in Database -
+
+
 
